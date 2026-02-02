@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header with Name -->
+    <header>
+        <div class="name-container">
+            <h1 class="styled-name">Yenework Fekadie</h1>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <ul class="nav-list">
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#projects" class="nav-link">Project details</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#recommendations" class="nav-link">Recommendations</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- About Me Section -->
+        <section id="about" class="section">
+            <div class="about-container">
+                <div class="profile-image">
+                    <img src="profile_name.png" alt="Profile Picture">
+                </div>
+                <div class="about-content">
+                    <h2>About Me</h2>
+                    <p>I'm a passionate full-stack developer with expertise in modern web technologies. I love creating
+                        innovative solutions and turning ideas into reality through code. With a strong foundation in
+                        both frontend and backend development, I enjoy tackling complex challenges and building
+                        user-friendly applications that make a difference.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2>Skills</h2>
+            <div class="skills-container">
+                <div class="skill-item">
+                    <i class="fab fa-html5 skill-logo"></i>
+                    <span class="skill-text">HTML5</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-css3-alt skill-logo"></i>
+                    <span class="skill-text">CSS3</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-js skill-logo"></i>
+                    <span class="skill-text">JavaScript</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-react skill-logo"></i>
+                    <span class="skill-text">React</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-node-js skill-logo"></i>
+                    <span class="skill-text">Node.js</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-python skill-logo"></i>
+                    <span class="skill-text">Python</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2>Project Details</h2>
+            <div class="projects-container">
+                <div class="project-card">
+                    <h3>E-Commerce Platform</h3>
+                    <p>A full-stack e-commerce solution built with React and Node.js, featuring user authentication,
+                        payment integration, and real-time inventory management.</p>
+                    <div class="project-tech">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Task Management App</h3>
+                    <p>A collaborative task management application with real-time updates, drag-and-drop functionality,
+                        and team collaboration features.</p>
+                    <div class="project-tech">
+                        <span>Vue.js</span>
+                        <span>Express</span>
+                        <span>Socket.io</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Weather Dashboard</h3>
+                    <p>An interactive weather dashboard that provides real-time weather data, forecasts, and beautiful
+                        visualizations using weather APIs.</p>
+                    <div class="project-tech">
+                        <span>JavaScript</span>
+                        <span>Chart.js</span>
+                        <span>OpenWeather API</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recommendations Section -->
+        <section id="recommendations" class="section">
+            <h2>Recommendations</h2>
+            <div class="recommendations-container">
+                <div class="recommendation-card">
+                    <p class="recommendation-text">"Yenework is an exceptional developer who consistently delivers
+                        high-quality work. His problem-solving skills and attention to detail are outstanding."</p>
+                    <p class="recommendation-author">- Sarah Johnson, Tech Lead at TechCorp</p>
+                </div>
+                <div class="recommendation-card">
+                    <p class="recommendation-text">"Working with Yenework was a great experience. He's knowledgeable,
+                        collaborative, and always willing to go the extra mile to ensure project success."</p>
+                    <p class="recommendation-author">- Michael Chen, Senior Developer at StartupXYZ</p>
+                </div>
+                <div class="recommendation-card">
+                    <p class="recommendation-text">"Yenework's expertise in full-stack development and his ability to adapt
+                        to new technologies make him an invaluable team member."</p>
+                    <p class="recommendation-author">- Emily Davis, Project Manager at Digital Solutions</p>
+                </div>
+            </div>
+
+            <!-- Add Recommendation Form -->
+            <div class="add-recommendation">
+                <h3>Add a Recommendation</h3>
+                <form id="recommendation-form">
+                    <div class="form-group">
+                        <label for="recommendation-text">Recommendation:</label>
+                        <textarea id="recommendation-text" required placeholder="Enter your recommendation"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="recommendation-author">Your Name & Title:</label>
+                        <input type="text" id="recommendation-author" required placeholder="Enter your name and title">
+                    </div>
+                    <button type="submit" class="submit-btn">Submit Recommendation</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Home Icon -->
+    <div class="home-icon">
+        <a href="#about">
+            <i class="fas fa-home"></i>
+        </a>
+    </div>
+
+    <!-- Popup Message -->
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span class="close-popup">&times;</span>
+            <h3>Thank You!</h3>
+            <p>Your recommendation has been successfully added to the list.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
